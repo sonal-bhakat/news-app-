@@ -1,0 +1,183 @@
+/* General Styling */
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #eef2f5;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+}
+
+/* Navigation Bar */
+nav {
+  width: 100%;
+  background-color: #005f99;
+  padding: 10px 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: flex-start;
+}
+
+nav button {
+  background-color: #007acc;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+nav button a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+nav button:hover {
+  background-color: #005f99;
+  transform: scale(1.05);
+}
+
+nav button:active {
+  transform: scale(0.95);
+  background-color: #004f80;
+}
+
+/* Weather App Container */
+.weather-app {
+  background-color: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  margin-top: 50px;
+  padding: 30px 40px;
+  text-align: center;
+  max-width: 500px;
+  width: 90%;
+}
+
+.weather-app h1 {
+  font-size: 24px;
+  color: #005f99;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Input Styling */
+.weather-app input[type="text"] {
+  width: calc(100% - 20px);
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.weather-app input[type="text"]:focus {
+  border-color: #007acc;
+  box-shadow: 0 0 8px rgba(0, 122, 204, 0.5);
+}
+
+/* Get Weather Button */
+.weather-app button {
+  background-color: #007acc;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.weather-app button:hover {
+  background-color: #005f99;
+  transform: scale(1.05);
+}
+
+.weather-app button:active {
+  transform: scale(0.95);
+  background-color: #004f80;
+}
+
+/* Weather Info Display */
+#weatherInfo {
+  margin-top: 30px;
+  text-align: left;
+}
+
+#cityName {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+#temperature {
+  font-size: 18px;
+  color: #ff5722;
+}
+
+#description {
+  font-size: 16px;
+  color: #555;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .weather-app {
+    padding: 20px 30px;
+  }
+
+  .weather-app h1 {
+    font-size: 20px;
+  }
+
+  .weather-app input[type="text"] {
+    font-size: 14px;
+  }
+
+  .weather-app button {
+    font-size: 14px;
+  }
+
+  #cityName {
+    font-size: 18px;
+  }
+
+  #temperature {
+    font-size: 16px;
+  }
+}
+
+body.sunny {
+  background: linear-gradient(to bottom, #f7b733, #fc4a1a);
+  color: #fff;
+}
+
+body.cloudy {
+  background: linear-gradient(to bottom, #d7d2cc, #304352);
+  color: #fff;
+}
+
+body.rainy {
+  background: linear-gradient(to bottom, #000046, #1cb5e0);
+  color: #fff;
+}
+
+body.snowy {
+  background: linear-gradient(to bottom, #83a4d4, #b6fbff);
+  color: #333;
+}
+
+body.stormy {
+  background: linear-gradient(to bottom, #2c3e50, #bdc3c7);
+  color: #fff;
+}
